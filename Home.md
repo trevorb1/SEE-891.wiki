@@ -8,4 +8,4 @@ This wiki holds more information about the project here.
 
 ## Other Notes
 
-Trevor is literally a hero 
+Trevor is the definition of a hero
